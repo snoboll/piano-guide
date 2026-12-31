@@ -1,0 +1,11 @@
+{
+  "name": "instrument",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node test/accuracy.mjs",
+    "replay": "node test/replay.mjs",
+    "maestro": "node test/maestro.mjs --set=check -v"
+  }
+}

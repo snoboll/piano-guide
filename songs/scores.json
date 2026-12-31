@@ -1,0 +1,695 @@
+[
+ {
+  "id": "fur-elise-beethoven",
+  "name": "Für Elise",
+  "by": "Beethoven",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.mid",
+  "licence": "Public Domain",
+  "typeset": "Stelios Samelis"
+ },
+ {
+  "id": "moonlight-sonata-1st-part-beethoven",
+  "name": "Moonlight Sonata, 1st part",
+  "by": "Beethoven",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/moonlight-mids.zip#moonlight1.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Stewart Holmes"
+ },
+ {
+  "id": "pathetique-slow-part-beethoven",
+  "name": "Pathétique, slow part",
+  "by": "Beethoven",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-2/pathetique-2.mid",
+  "licence": "Public Domain",
+  "typeset": "Chris Sawer"
+ },
+ {
+  "id": "sonata-no-20-minuet-beethoven",
+  "name": "Sonata No. 20, Minuet",
+  "by": "Beethoven",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no2_2/LVB_Sonate_49no2_2.mid",
+  "licence": "Public Domain",
+  "typeset": "Stelios Samelis"
+ },
+ {
+  "id": "symphony-no-5-beethoven",
+  "name": "Symphony No. 5",
+  "by": "Beethoven",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O67/beethoven_fifth_op67/beethoven_fifth_op67.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "minuet-in-e-flat-beethoven",
+  "name": "Minuet in E-flat",
+  "by": "Beethoven",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO82/menuett_WoO82/menuett_WoO82.mid",
+  "licence": "Public Domain",
+  "typeset": "Stelios Samelis"
+ },
+ {
+  "id": "turkish-march-mozart",
+  "name": "Turkish March",
+  "by": "Mozart",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca.mid",
+  "licence": "Public Domain",
+  "typeset": "Rune Zedeler and Chris Sawer"
+ },
+ {
+  "id": "sonata-in-a-theme-mozart",
+  "name": "Sonata in A, theme",
+  "by": "Mozart",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_1_tema/KV331_1_1_tema.mid",
+  "licence": "Public Domain",
+  "typeset": "Stelios Samelis"
+ },
+ {
+  "id": "sonata-facile-1st-part-mozart",
+  "name": "Sonata Facile, 1st part",
+  "by": "Mozart",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-1/K545-1.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 3.0",
+  "typeset": "Alejandro Sierra"
+ },
+ {
+  "id": "sonata-facile-2nd-part-mozart",
+  "name": "Sonata Facile, 2nd part",
+  "by": "Mozart",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-2/K545-2.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 3.0",
+  "typeset": "Alejandro Sierra"
+ },
+ {
+  "id": "fantasia-in-d-minor-mozart",
+  "name": "Fantasia in D minor",
+  "by": "Mozart",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV397/Fantasia/Fantasia.mid",
+  "licence": "Public Domain",
+  "typeset": "Andrés Necochea"
+ },
+ {
+  "id": "prelude-in-c-bach",
+  "name": "Prelude in C",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.mid",
+  "licence": "Public Domain",
+  "typeset": "Tobias Erbsland"
+ },
+ {
+  "id": "invention-no-1-bach",
+  "name": "Invention No. 1",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV772/bach-invention-01/bach-invention-01.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 3.0",
+  "typeset": "jeff covey"
+ },
+ {
+  "id": "invention-no-4-bach",
+  "name": "Invention No. 4",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV775/bach-invention-04/bach-invention-04.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ },
+ {
+  "id": "invention-no-8-bach",
+  "name": "Invention No. 8",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV779/bach-invention-08/bach-invention-08.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ },
+ {
+  "id": "invention-no-13-bach",
+  "name": "Invention No. 13",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV784/bach-invention-13/bach-invention-13.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ },
+ {
+  "id": "the-blue-danube-strauss",
+  "name": "The Blue Danube",
+  "by": "Strauss",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/blue_danube.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Nikos Kouremenos"
+ },
+ {
+  "id": "waltz-in-a-flat-brahms",
+  "name": "Waltz in A-flat",
+  "by": "Brahms",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-15/waltz-op39-15.mid",
+  "licence": "Public Domain",
+  "typeset": "Brian D. Rude"
+ },
+ {
+  "id": "arabesque-no-1-debussy",
+  "name": "Arabesque No. 1",
+  "by": "Debussy",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_1/debussy_Arabesque_1.mid",
+  "licence": "Public Domain",
+  "typeset": "Keith OHara"
+ },
+ {
+  "id": "clair-de-lune-debussy",
+  "name": "Clair de Lune",
+  "by": "Debussy",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.mid",
+  "licence": "Public Domain",
+  "typeset": "Keith OHara"
+ },
+ {
+  "id": "in-the-hall-of-the-mountain-king-grieg",
+  "name": "In the Hall of the Mountain King",
+  "by": "Grieg",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.mid",
+  "licence": "Public Domain",
+  "typeset": "Coyau"
+ },
+ {
+  "id": "ase-s-death-grieg",
+  "name": "Åse's Death",
+  "by": "Grieg",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/GriegE/O46/02-lamortdase/02-lamortdase.mid",
+  "licence": "Public Domain",
+  "typeset": "Deborah Lowrey"
+ },
+ {
+  "id": "wedding-day-at-troldhaugen-grieg",
+  "name": "Wedding Day at Troldhaugen",
+  "by": "Grieg",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.mid",
+  "licence": "Public Domain",
+  "typeset": "David Whipple"
+ },
+ {
+  "id": "gymnopedie-no-1-satie",
+  "name": "Gymnopédie No. 1",
+  "by": "Satie",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1.mid",
+  "licence": "Public Domain",
+  "typeset": "Evin Robertson"
+ },
+ {
+  "id": "gymnopedie-no-2-satie",
+  "name": "Gymnopédie No. 2",
+  "by": "Satie",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_2/gymnopedie_2.mid",
+  "licence": "Public Domain",
+  "typeset": "Evin Robertson"
+ },
+ {
+  "id": "gymnopedie-no-3-satie",
+  "name": "Gymnopédie No. 3",
+  "by": "Satie",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_3/gymnopedie_3.mid",
+  "licence": "Public Domain",
+  "typeset": "Evin Robertson"
+ },
+ {
+  "id": "gnossienne-no-1-satie",
+  "name": "Gnossienne No. 1",
+  "by": "Satie",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_1/no_1.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Knute Snortum"
+ },
+ {
+  "id": "gnossienne-no-3-satie",
+  "name": "Gnossienne No. 3",
+  "by": "Satie",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_3/no_3.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Frédéric Duperray"
+ },
+ {
+  "id": "nocturne-in-e-flat-chopin",
+  "name": "Nocturne in E-flat",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 3.0",
+  "typeset": "Renato Biolcati Rinaldi"
+ },
+ {
+  "id": "nocturne-in-e-minor-chopin",
+  "name": "Nocturne in E minor",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O72/nocturne_in_e_minor/nocturne_in_e_minor.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Benjamin D. Esham"
+ },
+ {
+  "id": "prelude-in-e-minor-chopin",
+  "name": "Prelude in E minor",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-4/Chop-28-4.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "prelude-in-b-minor-chopin",
+  "name": "Prelude in B minor",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-6/Chop-28-6.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "prelude-in-a-chopin",
+  "name": "Prelude in A",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-7/Chop-28-7.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "raindrop-prelude-chopin",
+  "name": "Raindrop Prelude",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/Chop-28-15.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "prelude-in-c-minor-chopin",
+  "name": "Prelude in C minor",
+  "by": "Chopin",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-20/Chop-28-20.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "minute-waltz-chopin",
+  "name": "Minute Waltz",
+  "by": "Chopin",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O64/chopin_valse_op64_no1/chopin_valse_op64_no1.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "waltz-in-b-minor-chopin",
+  "name": "Waltz in B minor",
+  "by": "Chopin",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O69/w10-h-moll-cfi/w10-h-moll-cfi.mid",
+  "licence": "Public Domain",
+  "typeset": "Roland Goretzki"
+ },
+ {
+  "id": "fantaisie-impromptu-chopin",
+  "name": "Fantaisie-Impromptu",
+  "by": "Chopin",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.mid",
+  "licence": "Public Domain",
+  "typeset": "Guy D. Lederfein"
+ },
+ {
+  "id": "candour-burgmuller",
+  "name": "Candour",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-01/25EF-01.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "arabesque-burgmuller",
+  "name": "Arabesque",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-02/25EF-02.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "pastorale-burgmuller",
+  "name": "Pastorale",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-03/25EF-03.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "innocence-burgmuller",
+  "name": "Innocence",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-05/25EF-05.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "tender-flower-burgmuller",
+  "name": "Tender Flower",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-10/25EF-10.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "ballade-burgmuller",
+  "name": "Ballade",
+  "by": "Burgmüller",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-15/25EF-15.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "of-foreign-lands-and-peoples-schumann",
+  "name": "Of Foreign Lands and Peoples",
+  "by": "Schumann",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No01/SchumannOp15No01.mid",
+  "licence": "Public Domain",
+  "typeset": "Ying-Chun Liu"
+ },
+ {
+  "id": "traumerei-schumann",
+  "name": "Träumerei",
+  "by": "Schumann",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.mid",
+  "licence": "Public Domain",
+  "typeset": "Ying-Chun Liu"
+ },
+ {
+  "id": "melody-schumann",
+  "name": "Melody",
+  "by": "Schumann",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/schumann-op68-01-melodie.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Philippe Hézaine"
+ },
+ {
+  "id": "soldiers-march-schumann",
+  "name": "Soldiers' March",
+  "by": "Schumann",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-02-marche-militaire/schumann-op68-02-marche-militaire.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Philippe Hézaine"
+ },
+ {
+  "id": "the-wild-rider-schumann",
+  "name": "The Wild Rider",
+  "by": "Schumann",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-08-cavalier-sauvage/schumann-op68-08-cavalier-sauvage.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Philippe Hézaine"
+ },
+ {
+  "id": "the-happy-farmer-schumann",
+  "name": "The Happy Farmer",
+  "by": "Schumann",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-10-gai-laboureur/schumann-op68-10-gai-laboureur.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Philippe Hézaine"
+ },
+ {
+  "id": "sicilienne-schumann",
+  "name": "Sicilienne",
+  "by": "Schumann",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-11-sicilienne/schumann-op68-11-sicilienne.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Philippe Hézaine"
+ },
+ {
+  "id": "sonatina-in-c-kuhlau",
+  "name": "Sonatina in C",
+  "by": "Kuhlau",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/KuhlauF/O20/sonatine-1-allegro/sonatine-1-allegro.mid",
+  "licence": "Public Domain",
+  "typeset": "Bas Wassink"
+ },
+ {
+  "id": "sonatina-op-36-no-1-clementi",
+  "name": "Sonatina Op. 36 No. 1",
+  "by": "Clementi",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/ClementiM/O36/sonatina-1/sonatina-1-mids.zip#sonatina-1-1.mid",
+  "licence": "Public Domain",
+  "typeset": "Brian D. Rude"
+ },
+ {
+  "id": "melody-no-1-czerny",
+  "name": "Melody No. 1",
+  "by": "Czerny",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-1/op840-1.mid",
+  "licence": "Public Domain",
+  "typeset": "Manuela"
+ },
+ {
+  "id": "melody-no-3-czerny",
+  "name": "Melody No. 3",
+  "by": "Czerny",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-3/op840-3.mid",
+  "licence": "Public Domain",
+  "typeset": "Manuela"
+ },
+ {
+  "id": "melody-no-5-czerny",
+  "name": "Melody No. 5",
+  "by": "Czerny",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-5/op840-5.mid",
+  "licence": "Public Domain",
+  "typeset": "Manuela"
+ },
+ {
+  "id": "old-french-song-tchaikovsky",
+  "name": "Old French Song",
+  "by": "Tchaikovsky",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/16OldFrenchSong/16OldFrenchSong.mid",
+  "licence": "Public Domain",
+  "typeset": "David McNamara"
+ },
+ {
+  "id": "march-of-the-wooden-soldiers-tchaikovsky",
+  "name": "March of the Wooden Soldiers",
+  "by": "Tchaikovsky",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers/05MarchOfTheWoodenSoldiers.mid",
+  "licence": "Public Domain",
+  "typeset": "Anonymous"
+ },
+ {
+  "id": "morning-prayer-tchaikovsky",
+  "name": "Morning Prayer",
+  "by": "Tchaikovsky",
+  "group": "Practice favourites",
+  "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/01MorningPrayer/01MorningPrayer.mid",
+  "licence": "Public Domain",
+  "typeset": "Rem Zolotykh"
+ },
+ {
+  "id": "the-entertainer-joplin",
+  "name": "The Entertainer",
+  "by": "Joplin",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer.mid",
+  "licence": "Public Domain",
+  "typeset": "Chris Sawer"
+ },
+ {
+  "id": "maple-leaf-rag-joplin",
+  "name": "Maple Leaf Rag",
+  "by": "Joplin",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/JoplinS/maple/maple.mid",
+  "licence": "Public Domain",
+  "typeset": "Chris Sawer"
+ },
+ {
+  "id": "the-easy-winners-joplin",
+  "name": "The Easy Winners",
+  "by": "Joplin",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/JoplinS/winners/winners.mid",
+  "licence": "Public Domain",
+  "typeset": "Tom Harke"
+ },
+ {
+  "id": "solace-joplin",
+  "name": "Solace",
+  "by": "Joplin",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/JoplinS/solace/solace.mid",
+  "licence": "Public Domain",
+  "typeset": "Magnus Lewis-Smith"
+ },
+ {
+  "id": "the-liberty-bell-sousa",
+  "name": "The Liberty Bell",
+  "by": "Sousa",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/SousaJP/TheLibertyBell/TheLibertyBell.mid",
+  "licence": "Public Domain",
+  "typeset": "Benjamin Bloomfield"
+ },
+ {
+  "id": "the-stars-and-stripes-forever-sousa",
+  "name": "The Stars and Stripes Forever",
+  "by": "Sousa",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/SousaJP/TheStarsAndStripesForever/TheStarsAndStripesForever.mid",
+  "licence": "Public Domain",
+  "typeset": "Benjamin Bloomfield"
+ },
+ {
+  "id": "carmen-prelude-bizet",
+  "name": "Carmen, Prelude",
+  "by": "Bizet",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/BizetG/prelude/prelude.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 2.5",
+  "typeset": "Alex O'S"
+ },
+ {
+  "id": "brindisi-from-la-traviata-verdi",
+  "name": "Brindisi from La Traviata",
+  "by": "Verdi",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/Traviata_02.mid",
+  "licence": "Public Domain",
+  "typeset": "Alberto Corella"
+ },
+ {
+  "id": "tambourin-rameau",
+  "name": "Tambourin",
+  "by": "Rameau",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/RameauJP/tambourin/tambourin.mid",
+  "licence": "Public Domain",
+  "typeset": "Ludovic Sardain"
+ },
+ {
+  "id": "moment-musical-no-3-schubert",
+  "name": "Moment Musical No. 3",
+  "by": "Schubert",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/SchubertF/D780/MomentsNo3/MomentsNo3.mid",
+  "licence": "Public Domain",
+  "typeset": "Claude Chaudron"
+ },
+ {
+  "id": "marche-militaire-schubert",
+  "name": "Marche Militaire",
+  "by": "Schubert",
+  "group": "Ragtime and marches",
+  "source": "https://www.mutopiaproject.org/ftp/SchubertF/D733/SchubertF-D733-1-TroisMarches/SchubertF-D733-1-TroisMarches.mid",
+  "licence": "Public Domain",
+  "typeset": "Ph. Raynaud"
+ },
+ {
+  "id": "prelude-in-c-sharp-minor-rachmaninoff",
+  "name": "Prelude in C-sharp minor",
+  "by": "Rachmaninoff",
+  "group": "Big show pieces",
+  "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O3/rach-prelude-op3-no2/rach-prelude-op3-no2.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Petro Kostandy"
+ },
+ {
+  "id": "consolation-no-3-liszt",
+  "name": "Consolation No. 3",
+  "by": "Liszt",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no3/liszt-consolation-no3.mid",
+  "licence": "Creative Commons Attribution 3.0",
+  "typeset": "Ryan Prince"
+ },
+ {
+  "id": "venetian-boat-song-mendelssohn",
+  "name": "Venetian Boat Song",
+  "by": "Mendelssohn",
+  "group": "Dreamy",
+  "source": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O19/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6.mid",
+  "licence": "Creative Commons Attribution 3.0",
+  "typeset": "Ryan Prince"
+ },
+ {
+  "id": "french-suite-no-3-minuet-bach",
+  "name": "French Suite No. 3, Minuet",
+  "by": "Bach",
+  "group": "Game favourites",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV814/french-suite-3/french-suite-3-mids.zip#bach-french-suite-3-menuet.mid",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0",
+  "typeset": "Knute Snortum and Joel Mayes"
+ },
+ {
+  "id": "minuet-in-g-petzold",
+  "name": "Minuet in G",
+  "by": "Petzold",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ },
+ {
+  "id": "minuet-in-g-minor-petzold",
+  "name": "Minuet in G minor",
+  "by": "Petzold",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh115/anna-magdalena-05/anna-magdalena-05.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ },
+ {
+  "id": "musette-bach",
+  "name": "Musette",
+  "by": "Bach",
+  "group": "Classics",
+  "source": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh126/anna-magdalena-22/anna-magdalena-22.mid",
+  "licence": "Public Domain",
+  "typeset": "Allen Garvin"
+ }
+]

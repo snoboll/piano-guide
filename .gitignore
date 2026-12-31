@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+recordings/
+datasets/
+.venv/
+*.zip
+__pycache__/
+.claude/
+train/runs/*.log

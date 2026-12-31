@@ -1,0 +1,85 @@
+# Traditional and other public domain tunes, in ABC-like notation (L:1/8).
+# Written out for this app; checked by songs/build.mjs (bar lengths, chords).
+# id | name | by | group | metre | key | tempo
+@ twinkle | Twinkle Twinkle (Blinka lilla stjärna) | Traditional, France | First songs | 4/4 | C | 100
+"C"C2C2G2G2|"F"A2A2"C"G4|"F"F2F2"C"E2E2|"G"D2D2"C"C4|"C"G2G2"F"F2F2|"C"E2E2"G"D4|"C"G2G2"F"F2F2|"C"E2E2"G"D4|"C"C2C2G2G2|"F"A2A2"C"G4|"F"F2F2"C"E2E2|"G"D2D2"C"C4|
+@ frere | Frère Jacques (Broder Jakob) | Traditional, France | First songs | 4/4 | C | 100
+"C"C2D2E2C2|"C"C2D2E2C2|"C"E2F2G4|"C"E2F2G4|"C"GAGFE2C2|"C"GAGFE2C2|"C"C2"G"G,2"C"C4|"C"C2"G"G,2"C"C4|
+@ mary | Mary Had a Little Lamb | Traditional, USA | First songs | 4/4 | C | 110
+"C"E2D2C2D2|"C"E2E2E4|"G"D2D2D4|"C"E2G2G4|"C"E2D2C2D2|"C"E2E2E2E2|"G"D2D2E2D2|"C"C8|
+@ hotcross | Hot Cross Buns | Traditional, England | First songs | 4/4 | C | 110
+"C"E4"G"D4|"C"C8|"C"E4"G"D4|"C"C8|"C"C2C2C2C2|"G"D2D2D2D2|"C"E4"G"D4|"C"C8|
+@ lightly | Lightly Row (Hänschen klein) | Traditional, Germany | First songs | 4/4 | C | 110
+"C"G2E2E4|"G"F2D2D4|"C"C2D2E2F2|"C"G2G2G4|"C"G2E2E4|"G"F2D2D4|"C"C2E2G2G2|"C"C8|"G"D2D2D2D2|"G"D2E2F4|"C"E2E2E2E2|"C"E2F2G4|"C"G2E2E4|"G"F2D2D4|"C"C2E2G2G2|"C"C8|
+@ auclair | Au clair de la lune | Traditional, France | First songs | 4/4 | C | 100
+"C"C2C2C2D2|"C"E4"G"D4|"C"C2E2"G"D2D2|"C"C8|"C"C2C2C2D2|"C"E4"G"D4|"C"C2E2"G"D2D2|"C"C8|"G"D2D2D2D2|"Am"A,4A,4|"G"D2C2B,2A,2|"G"G,8|"C"C2C2C2D2|"C"E4"G"D4|"C"C2E2"G"D2D2|"C"C8|
+@ row | Row, Row, Row Your Boat | Traditional, USA | First songs | 6/8 | C | 90
+"C"C3C3|"C"C2DE3|"C"E2DE2F|"C"G6|"C"cccGGG|"C"EEECCC|"G"G2FE2D|"C"C6|
+@ london | London Bridge | Traditional, England | First songs | 4/4 | C | 110
+"C"G3AG2F2|"C"E2F2G4|"G"D2E2F4|"C"E2F2G4|"C"G3AG2F2|"C"E2F2G4|"G"D4G4|"C"E2C6|
+@ macdonald | Old MacDonald | Traditional | First songs | 4/4 | G | 120
+"G"G2G2G2D2|"C"E2E2"G"D4|"G"B2B2"D"A2A2|"G"G6D2|"G"G2G2G2D2|"C"E2E2"G"D4|"G"B2B2"D"A2A2|"G"G6DD|"G"G2G2G2DD|"G"G2G2G4|"G"GGG2GGG2|"G"GGGGG2G2|"G"G2G2G2D2|"C"E2E2"G"D4|"G"B2B2"D"A2A2|"G"G8|
+@ spider | Itsy Bitsy Spider (Imse vimse spindel) | Traditional | First songs | 6/8 | G | 90
+z3z2D|"G"G2GG2A|"G"B3B2B|"D"A2GA2B|"G"G6|"G"B3B2c|"G"d3z2d|"C"c2B"D"c2d|"G"B6|"G"G3G2A|"G"B3z2B|"D"A2GA2B|"G"G3D2D|"G"G2GG2A|"G"B3B2B|"D"A2GA2B|"G"G6|
+@ weasel | Pop Goes the Weasel | Traditional, England | First songs | 6/8 | C | 100
+z3z2G,|"C"C2C"G"D2D|"C"EGEC2G,|"C"C2C"G"D2D|"C"E3C2G,|"C"C2C"G"D2D|"C"EGEC3|"F"A3"G"D2F|"C"E3C3|
+@ birthday | Happy Birthday | Patty and Mildred Hill | First songs | 3/4 | F | 110
+z4C3/2C/2|"F"D2C2F2|"C"E4C3/2C/2|"C"D2C2G2|"F"F4C3/2C/2|"F"c2A2F2|"Bb"E2D2B3/2B/2|"F"A2F2"C"G2|"F"F6|
+@ saints | When the Saints Go Marching In | Traditional, USA | Folk favourites | 4/4 | C | 130
+z2C2E2F2|"C"G8|z2C2E2F2|"C"G8|z2C2E2F2|"C"G4E4|"C"C4E4|"G"D8|z2E2E2D2|"C"C6C2|"C"E4G4|"F"G4F4|"F"F4E2F2|"C"G4E4|"G"C4D4|"C"C8|
+@ yankee | Yankee Doodle | Traditional, USA | Folk favourites | 4/4 | G | 130
+"G"G2G2A2B2|"G"G2B2"D"A2D2|"G"G2G2A2B2|"G"G4"D"F4|"G"G2G2A2B2|"C"c2B2A2G2|"D"F2D2E2F2|"G"G4G4|"C"E3FE2D2|"C"E2F2G4|"G"D3ED2C2|"G"B,4D4|"C"E3FE2D2|"C"E2F2G2E2|"G"D2G2"D"F2A2|"G"G4G4|
+@ susanna | Oh! Susanna | Stephen Foster | Folk favourites | 4/4 | C | 120
+z4z2CD|"C"E2G2G3A|"C"G2E2C3D|"C"E2E2D2C2|"G"D6CD|"C"E2G2G3A|"C"G2E2C3D|"C"E2E2"G"D2D2|"C"C8|"F"F4F4|"F"A2A4A2|"C"G2G2E2C2|"G"D6CD|"C"E2G2G3A|"C"G2E2C3D|"C"E2E2"G"D2D2|"C"C8|
+@ amazing | Amazing Grace | Traditional, USA | Folk favourites | 3/4 | G | 80
+z4D2|"G"G4BG|"G"B4A2|"C"G4E2|"G"D4D2|"G"G4BG|"G"B4A2|"D"d6|"D"d4B2|"G"d4BG|"G"B4A2|"C"G4E2|"G"D4D2|"G"G4BG|"D"B4A2|"G"G6|"G"G4z2|
+@ auld | Auld Lang Syne | Traditional, Scotland | Folk favourites | 4/4 | C | 100
+z4z2G,2|"C"C3CC2E2|"G"D3CD2E2|"C"C3CE2G2|"F"A6A2|"C"G3EE2C2|"G"D3CD2E2|"F"C3A,"G"A,2G,2|"C"C6A2|"C"G3EE2C2|"G"D3CD2A2|"C"G3EE2G2|"F"A6A2|"C"G3EE2C2|"G"D3CD2E2|"F"C3A,"G"A,2G,2|"C"C8|
+@ greensleeves | Greensleeves | Traditional, England | Folk favourites | 6/8 | Am | 80
+z3z2A|"Am"c2de3/2f/2e|"G"d2BG3/2A/2B|"Am"c2AA3/2^G/2A|"E"B2^GE2A|"Am"c2de3/2f/2e|"G"d2BG3/2A/2B|"Am"c3/2B/2A"E"^G3/2^F/2^G|"Am"A6|"C"g3g3/2f/2e|"G"d2BG3/2A/2B|"Am"c2AA3/2^G/2A|"E"B2^GE3|"C"g3g3/2f/2e|"G"d2BG3/2A/2B|"Am"c3/2B/2A"E"^G3/2^F/2^G|"Am"A6|
+@ danny | Londonderry Air (Danny Boy) | Traditional, Ireland | Folk favourites | 4/4 | C | 70
+z4zB,CD|"C"E3DEAGE|"F"DCA,3CEF|"C"G3AGECE|"G"D5B,CD|"C"E3DEAGE|"F"DCA,3B,CD|"C"E3F"G"EDCD|"C"C5GAB|"C"c3BBAGA|"C"GEC3GAB|"C"c3BBAGE|"G"D5GGG|"C"e3d"F"dcAc|"C"GEC3B,CD|"C"EAGE"G"DCA,B,|"C"C8|
+@ bonnie | My Bonnie | Traditional, Scotland | Folk favourites | 3/4 | G | 130
+z4D2|"G"B3AG2|"C"A2G2E2|"G"D2B,4|"G"B,4D2|"G"B3AG2|"G"G2F2G2|"D"A6|"D"A4D2|"G"B3AG2|"C"A2G2E2|"G"D2B,4|"G"B,4D2|"C"E2A2G2|"D"F2E2F2|"G"G6|"G"G6|"G"D6|"G"G6|"C"E6|"C"A6|"D"F4F2|"D"F2E2F2|"G"G4A2|"G"B6|"G"D6|"G"G6|"C"E6|"C"A4G2|"D"F4F2|"D"F2E2F2|"G"G6|"G"G6|
+@ clementine | Oh My Darling, Clementine | Traditional, USA | Folk favourites | 3/4 | F | 120
+z4F3/2F/2|"F"F2C2A3/2A/2|"F"A2F2F3/2A/2|"F"c2c2BA|"C"G4GA|"Bb"B2B2AG|"F"A2F2F3/2A/2|"C"G2C2EG|"F"F6|
+@ drunken | Drunken Sailor | Traditional shanty | Folk favourites | 4/4 | Dm | 150
+"Dm"A2AAA2AA|"Dm"A2D2F2A2|"C"G2GGG2GG|"C"G2C2E2G2|"Dm"A2AAA2AA|"Dm"A2=B2c2d2|"C"c2A2G2E2|"Dm"D4D4|"Dm"A4A4|"Dm"A2D2F2A2|"C"G4G4|"C"G2C2E2G2|"Dm"A4A4|"Dm"A2=B2c2d2|"C"c2A2G2E2|"Dm"D4D4|
+@ auralee | Aura Lee | George Poulton | Folk favourites | 4/4 | G | 90
+"G"D2G2F2G2|"A"A2E2A4|"D"G2F2E2F2|"G"G8|"G"D2G2F2G2|"A"A2E2A4|"D"G2F2E2F2|"G"G8|"G"B2B2B4|"Em"B2B2B4|"C"B2A2G2A2|"G"B8|"G"B2B2c2B2|"A"A2E2A4|"D"G2F2E2F2|"G"G8|
+@ korobeiniki | Korobeiniki (the Tetris song) | Traditional, Russia | Game favourites | 4/4 | Am | 150
+"E"e4B2c2|"E"d4c2B2|"Am"A4A2c2|"Am"e4d2c2|"E"B6c2|"E"d4e4|"Am"c4A4|"Am"A8|"Dm"z2d4f2|"Dm"a4g2f2|"C"e6c2|"C"e4d2c2|"E"B4B2c2|"E"d4e4|"Am"c4A4|"Am"A8|
+@ ode-full | Ode to Joy, full tune | Beethoven | Famous themes | 4/4 | G | 110
+"G"B2B2c2d2|"D"d2c2B2A2|"G"G2G2A2B2|"G"B3A"D"A4|"G"B2B2c2d2|"D"d2c2B2A2|"G"G2G2A2B2|"D"A3G"G"G4|"D"A2A2B2G2|"D"A2Bc"G"B2G2|"D"A2Bc"B"B2A2|"Em"G2A2"D"D4|"G"B2B2c2d2|"D"d2c2B2A2|"G"G2G2A2B2|"D"A3G"G"G4|
+@ cancan | Can-Can | Offenbach | Famous themes | 4/4 | C | 160
+"C"C8|"G"D2F2E2D2|"C"G4G4|"C"G2A2E2F2|"G"D4D4|"G"D2F2E2D2|"C"C2c2B2A2|"G"G2F2E2D2|"C"C8|"G"D2F2E2D2|"C"G4G4|"C"G2A2E2F2|"G"D4D4|"G"D2F2E2D2|"C"C2G2"G"D2E2|"C"C8|
+@ largo | New World Largo (Going Home) | Dvořák | Famous themes | 4/4 | C | 60
+"C"E3GG4|"C"E3DC4|"G"D3EG3E|"G"D8|"C"E3GG4|"C"E3DC4|"G"D2E2D3C|"C"C8|
+@ swanlake | Swan Lake Theme | Tchaikovsky | Famous themes | 4/4 | Am | 90
+"Am"e8|"Dm"A2B2c2d2|"Am"e6c2|"Am"e6c2|"Am"e6A2|"F"c2A2F2c2|"Am"A8|"E"z2d2c2B2|"Am"e8|"Dm"A2B2c2d2|"Am"e6c2|"Am"e6c2|"Am"e6A2|"F"c2A2F2c2|"Am"A8|"Am"A8|
+@ canon | Canon in D | Pachelbel | Famous themes | 4/4 | D | 70
+"D"f4"A"e4|"Bm"d4"F#m"c4|"G"B4"D"A4|"G"B4"A"c4|"D"d4"A"c4|"Bm"B4"F#m"A4|"G"G4"D"F4|"G"G4"A"E4|"D"dcdD"A"CAEF|"Bm"DdcB"F#m"cfab|"G"gfeg"D"fedc|"G"BAGF"A"EGFE|"D"D8|
+@ spring | Spring from The Four Seasons | Vivaldi | Famous themes | 4/4 | C | 110
+z4z2C2|"C"E2E2E2DC|"C"G6GF|"C"E2E2E2DC|"C"G6GF|"C"E2FG"G"F2E2|"G"D6C2|"C"E2E2E2DC|"C"G6GF|"C"E2E2E2DC|"C"G6GF|"C"E2FG"G"F2E2|"G"D6z2|
+@ jingle | Jingle Bells | James Pierpont | Christmas | 4/4 | G | 150
+"G"B2B2B4|"G"B2B2B4|"G"B2d2G3A|"G"B8|"C"c2c2c3c|"G"c2B2B2BB|"D"B2A2A2B2|"D"A4d4|"G"B2B2B4|"G"B2B2B4|"G"B2d2G3A|"G"B8|"C"c2c2c3c|"G"c2B2B2BB|"D"d2d2c2A2|"G"G8|
+@ silent | Silent Night (Stilla natt) | Franz Gruber | Christmas | 6/8 | C | 60
+"C"G3/2A/2GE3|"C"G3/2A/2GE3|"G"d2dB3|"C"c2cG3|"F"A2Ac3/2B/2A|"C"G3/2A/2GE3|"F"A2Ac3/2B/2A|"C"G3/2A/2GE3|"G"d2df3/2d/2B|"C"c3e3|"C"cGE"G"G3/2F/2D|"C"C6|
+@ tannenbaum | O Christmas Tree (O Tannenbaum) | Traditional, Germany | Christmas | 3/4 | F | 90
+z4zC|"F"F3/2F/2F3G|"F"A3/2A/2A3A|"C"GAB2E2|"C"G2"F"F2zc|"F"cAd3c|"C"cBB3B|"C"BGc3B|"F"BAA2zC|"F"F3/2F/2F3G|"F"A3/2A/2A3A|"C"GAB2E2|"C"G2"F"F4|
+@ wewish | We Wish You a Merry Christmas | Traditional, England | Christmas | 3/4 | G | 150
+z4D2|"G"G2GAGF|"C"E2E2E2|"A"A2ABAG|"D"F2D2D2|"B"B2BcBA|"Em"G2E2DD|"C"E2A2"D"F2|"G"G4D2|"G"G2G2G2|"D"F4F2|"Em"G2F2E2|"D"D4A2|"G"B2A2G2|"D"d2D2DD|"C"E2A2"D"F2|"G"G6|
+@ deck | Deck the Halls | Traditional, Wales | Christmas | 4/4 | C | 140
+"C"G3FE2D2|"C"C2D2E2C2|"G"DEFDE3D|"C"C2"G"B,2"C"C4|"C"G3FE2D2|"C"C2D2E2C2|"G"DEFDE3D|"C"C2"G"B,2"C"C4|"G"D3EF2D2|"C"E3F"G"G2D2|"C"E^FG2"D"ABc2|"D"B2A2"G"G4|"C"G3FE2D2|"C"C2D2E2C2|"F"AAAA"C"G3F|"G"E2D2"C"C4|
+@ joy | Joy to the World | Lowell Mason | Christmas | 4/4 | C | 120
+"C"c4B3A|"C"G6F2|"C"E4"G"D4|"C"C6G2|"F"A6A2|"G"B6B2|"C"c6c2|"C"c2B2A2G2|"C"G3FE2c2|"C"c2B2A2G2|"C"G3FE2E2|"C"E2E2E2EF|"C"G6FE|"G"D2D2D2DE|"G"F6ED|"C"C2c4"F"A2|"C"G3F"G"E2F2|"C"E4"G"D4|"C"C8|
+@ adeste | O Come, All Ye Faithful | John Francis Wade | Christmas | 4/4 | G | 110
+z4z2G2|"G"G4D2G2|"D"A4D4|"G"B2A2"C"B2c2|"G"B4"D"A2G2|"Em"G4"D"F2E2|"D"F2G2A2B2|"D"F4"A"E3D|"D"D6z2|"G"d4c2B2|"C"c4"G"B4|"D"A2B2G2A2|"D"F3ED2G2|"G"G2F2G2A2|"G"G4D2B2|"G"B2A2B2c2|"D"B4A2B2|"C"c2B2"D"A2G2|"D"F4"C"G2c2|"G"B4"D"A3G|"G"G8|
+@ noel | The First Noel | Traditional, England | Christmas | 3/4 | C | 100
+z4ED|"C"C3DEF|"C"G4AB|"F"c2B2A2|"C"G4AB|"F"c2B2A2|"G"G2A2B2|"C"c2G2"F"F2|"C"E4ED|"C"C3DEF|"C"G4AB|"F"c2B2A2|"C"G4AB|"F"c2B2A2|"G"G2A2B2|"C"c2G2"F"F2|"C"E6|
+@ godrest | God Rest Ye Merry, Gentlemen | Traditional, England | Christmas | 4/4 | Em | 140
+z4z2E2|"Em"E2B2B2A2|"Em"G2F2E2D2|"Em"E2F2G2A2|"B"B6E2|"Em"E2B2B2A2|"Em"G2F2E2D2|"Em"E2F2G2A2|"B"B6B2|"Am"c2A2B2c2|"G"d2e2B2A2|"Em"G2E2F2G2|"D"A4G2A2|"G"B4c2B2|"Em"B2A2G2F2|"Em"E4GFE2|"D"A4G2A2|"G"B2c2d2e2|"D"B2A2G2F2|"Em"E8|
+@ wenceslas | Good King Wenceslas | Traditional, Finland | Christmas | 4/4 | G | 130
+"G"G2G2G2A2|"G"G2G2D4|"C"E2D2"D"E2F2|"G"G4G4|"G"G2G2G2A2|"G"G2G2D4|"C"E2D2"D"E2F2|"G"G4G4|"G"d2c2B2A2|"G"B2A2G4|"C"E2D2"D"E2F2|"G"G4G4|"G"D2D2"D"E2F2|"G"G2G2"D"A4|"G"d2c2B2A2|"G"G4"C"c4|"G"G8|
+@ hark | Hark! The Herald Angels Sing | Mendelssohn | Christmas | 4/4 | G | 120
+"G"D2G2G3F|"G"G2B2"D"B2A2|"G"d2d2"C"d3c|"G"B2"D"A2"G"B4|"G"D2G2G3F|"G"G2B2"D"B2A2|"D"d2A2"A"A3G|"D"F2E2D4|"G"d2d2d2G2|"C"c2B2"D"B2A2|"G"d2d2d2G2|"C"c2B2"D"B2A2|"C"e2e2e2d2|"C"c2B2c4|"D"A2Bc"G"d2G2|"G"G2A2B4|"C"e2e2e2d2|"C"c2B2c4|"D"A2Bc"G"d2G2|"G"G2"D"A2"G"G4|

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Piano guide</title>
+<meta name="claude:search" content="A piano practice guide that listens to a real piano through the microphone. Falling notes lead to an on-screen keyboard, the page waits for each right note and shows green or red. Has over 110 songs at five levels (classics, folk, Christmas, ragtime, the Tetris song), left, right or both hands, opens MIDI and MusicXML files, makes practice songs from chord names or from what you play, can play each song for you, and free play with or without recording. Blue and yellow, made for a phone on a music stand. Also known as a piano tutor or note recogniser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14349a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+  <div class="keys" aria-hidden="true"></div>
+  <div class="homebody">
+    <h1>Play your real piano. The phone listens.</h1>
+    <p class="lead">Stand it near the keys and pick a song.</p>
+    <div class="find">
+      <input id="search" type="search" placeholder="Search songs" aria-label="Search songs" autocomplete="off" enterkeyhint="search">
+      <input id="file" type="file" multiple hidden>
+    </div>
+    <p id="added" role="status" hidden></p>
+    <div id="tabs" class="seg" role="group" aria-label="Which songs to show">
+      <button id="tab-mine">My songs</button><button id="tab-library">Library</button>
+    </div>
+    <div id="making">
+      <button id="add">Add a file</button>
+      <button id="fromChords">Make from chords</button>
+    </div>
+    <div id="groups" role="group" aria-label="Kinds of songs"></div>
+    <div id="songs" role="radiogroup" aria-label="What to play"></div>
+    <p id="none" hidden></p>
+    <details id="credits"><summary>Where the songs come from</summary><div id="creditList"></div></details>
+  </div>
+  <div id="dock">
+    <div class="dockbody">
+      <div class="now"><p id="picked"></p><button id="rec" role="switch" hidden>Record</button></div>
+      <div id="setup" hidden>
+        <div id="levels" class="seg" role="radiogroup" aria-label="Level"></div>
+        <p id="levelNote" class="small"></p>
+        <div id="hands" class="seg" role="radiogroup" aria-label="Hands">
+          <button role="radio" id="hand-L">Left hand</button><button role="radio" id="hand-both">Both</button><button role="radio" id="hand-R">Right hand</button>
+        </div>
+      </div>
+      <div id="modes" class="seg" role="radiogroup" aria-label="Recording" hidden>
+        <button role="radio" id="mode-play">Just play</button><button role="radio" id="mode-record">Play and record</button>
+      </div>
+      <div id="go">
+        <button id="hear" class="big quiet">Play it for me</button>
+        <button id="start" class="big">Start listening</button>
+      </div>
+      <p id="problem" role="alert" hidden></p>
+      <p class="small" id="recordNote"></p>
+    </div>
+  </div>
+</main>
+
+<dialog id="maker" aria-labelledby="makerTitle">
+  <form method="dialog" id="makerForm">
+    <h2 id="makerTitle">Make a song from chords</h2>
+    <label>Name<input id="makerName" autocomplete="off" placeholder="My song"></label>
+    <label>Chords, in order<textarea id="makerChords" rows="6" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="Am F C G x2&#10;F G Am Am"></textarea></label>
+    <p class="small">Write one line per part. End a line with x2 to play it twice.</p>
+    <div class="pair">
+      <label>Each chord lasts<select id="makerEach"><option value="4">4 beats</option><option value="2">2 beats</option></select></label>
+      <label>Beats a minute<input id="makerTempo" type="number" inputmode="numeric" min="40" max="200" value="90"></label>
+    </div>
+    <p id="makerProblem" role="alert" hidden></p>
+    <button id="makerSave" class="big" value="save">Make the song</button>
+    <button class="plain" value="cancel" formnovalidate>Cancel</button>
+  </form>
+</dialog>
+
+<main id="play" hidden>
+  <header>
+    <button id="back" aria-label="Stop and go back">Stop</button>
+    <div id="title"></div>
+    <div id="progress"></div>
+  </header>
+  <div id="status" aria-live="polite"><strong id="big"></strong><span id="sub"></span></div>
+  <canvas id="stage"></canvas>
+  <footer>
+    <div class="meter" aria-label="Microphone level"><i id="level"></i></div>
+    <div id="delay">Delay: play a note</div>
+    <button id="misheard">I played it right</button>
+    <button id="pause" hidden>Pause</button>
+    <select id="speed" aria-label="Speed" hidden><option value="1">Full speed</option><option value="0.75">¾ speed</option><option value="0.5">Half speed</option></select>
+    <button id="yourTurn" hidden>Your turn</button>
+  </footer>
+  <button id="resume" class="big" hidden>Tap to keep listening</button>
+</main>
+
+<main id="done" hidden>
+  <h1 id="doneTitle"></h1>
+  <dl id="stats"></dl>
+  <p id="verdict"></p>
+  <section id="keep">
+    <h2 id="keepTitle">Save this recording</h2>
+    <p id="keepNote">Did you press only the right keys, whatever the app said? Runs that were 100% right become the gold standard the listening is tuned against.</p>
+    <button id="saveRight" class="big">I was 100% right</button>
+    <button id="saveSlips" class="big quiet">I made a mistake</button>
+    <p id="saved" role="status" hidden></p>
+  </section>
+  <section id="keepSong" hidden>
+    <h2>Practise what you just played</h2>
+    <p id="keepSongNote">Turn it into a song with 5 levels and separate hands.</p>
+    <label>Name<input id="keepSongName" autocomplete="off" placeholder="My song"></label>
+    <button id="keepSongSave" class="big quiet">Add to My songs</button>
+  </section>
+  <button id="again" class="big quiet">Play it again</button>
+  <button id="other" class="plain">Pick something else</button>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
